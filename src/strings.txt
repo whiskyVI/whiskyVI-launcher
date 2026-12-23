@@ -1,0 +1,80 @@
+key|en|pt|fr|de|es|it
+settings|Settings|Definições|Réglages|Einstellungen|Ajustes|Impostazioni
+back|Back|Voltar|Retour|Zurück|Volver|Indietro
+save|Save|Guardar|Enregistrer|Speichern|Guardar|Salva
+saved|Settings saved on this device.|Definições guardadas neste dispositivo.|Réglages enregistrés sur cet appareil.|Einstellungen auf diesem Gerät gespeichert.|Ajustes guardados en este dispositivo.|Impostazioni salvate su questo dispositivo.
+gpu|GRAPHICS CARD|PLACA GRÁFICA|CARTE GRAPHIQUE|GRAFIKKARTE|TARJETA GRÁFICA|SCHEDA VIDEO
+vram|VRAM   /   ENTIRE GPU|VRAM   /   TOTAL DA PLACA|VRAM   /   CARTE ENTIÈRE|VRAM   /   GESAMTE GPU|VRAM   /   TODA LA GPU|VRAM   /   INTERA GPU
+no_gpu|No NVIDIA reading|Sem leitura NVIDIA|Aucune mesure NVIDIA|Keine NVIDIA-Daten|Sin datos de NVIDIA|Nessun dato NVIDIA
+no_smi|nvidia-smi unavailable|nvidia-smi indisponível|nvidia-smi indisponible|nvidia-smi nicht verfügbar|nvidia-smi no disponible|nvidia-smi non disponibile
+peak|Peak|Pico|Pic|Spitze|Pico|Picco
+detecting|Detecting GPU…|A detetar a placa gráfica…|Détection de la carte…|GPU wird erkannt…|Detectando tarjeta…|Rilevamento scheda…
+waiting|Waiting for data|A aguardar leitura|En attente|Warte auf Daten|Esperando datos|In attesa di dati
+native|Linux  ·  Direct launch|Linux  ·  Arranque direto|Linux  ·  Lancement direct|Linux  ·  Direktstart|Linux  ·  Inicio directo|Linux  ·  Avvio diretto
+graphics|Graphics profile|Perfil gráfico|Profil graphique|Grafikprofil|Perfil gráfico|Profilo grafico
+scope_profiles|Selecting a profile enables Gamescope|Escolher um perfil ativa o Gamescope|Choisir un profil active Gamescope|Profilwahl aktiviert Gamescope|Al elegir un perfil se activa Gamescope|Un profilo attiva Gamescope
+economy|Power saver|Económico|Économie|Sparmodus|Ahorro|Risparmio
+laptop|Laptop|Portátil|Portable|Laptop|Portátil|Portatile
+balanced|Balanced|Equilibrado|Équilibré|Ausgewogen|Equilibrado|Bilanciato
+resolution|Game resolution|Resolução do jogo|Résolution du jeu|Spielauflösung|Resolución del juego|Risoluzione del gioco
+default|Default|Predefinido|Par défaut|Standard|Predeterminado|Predefinita
+quality|Quality|Qualidade|Qualité|Qualität|Calidad|Qualità
+performance|Performance|Desempenho|Performances|Leistung|Rendimiento|Prestazioni
+filter|Scaling filter|Filtro de escala|Filtre de mise à l’échelle|Skalierungsfilter|Filtro de escalado|Filtro di ridimensionamento
+linear|Linear|Linear|Linéaire|Linear|Lineal|Lineare
+output|Output resolution|Resolução de saída|Résolution de sortie|Ausgabeauflösung|Resolución de salida|Risoluzione di uscita
+framerate|Frame rate limit|Limite de fotogramas|Limite d’images par s|FPS-Limit|Límite de FPS|Limite FPS
+vodka_path|Path to vodka.exe|Caminho para vodka.exe|Chemin de vodka.exe|Pfad zu vodka.exe|Ruta de vodka.exe|Percorso di vodka.exe
+choose|Choose file|Escolher ficheiro|Choisir le fichier|Datei wählen|Elegir archivo|Scegli file
+scope_toggle|Use Gamescope|Usar Gamescope|Utiliser Gamescope|Gamescope nutzen|Usar Gamescope|Usa Gamescope
+scope_active|Gamescope applies the resolution, filter and FPS limit.|O Gamescope aplica a resolução, o filtro e o limite de FPS.|Gamescope applique la résolution, le filtre et la limite d’images par seconde.|Gamescope steuert Auflösung, Filter und FPS-Limit.|Gamescope aplica la resolución, el filtro y el límite de FPS.|Gamescope applica risoluzione, filtro e limite FPS.
+scope_off|Direct launch keeps the application's own graphics settings.|O arranque direto mantém as definições gráficas da aplicação.|Le lancement direct conserve les réglages graphiques de l’application.|Beim Direktstart gelten die Grafikeinstellungen der Anwendung.|El inicio directo mantiene los ajustes gráficos de la aplicación.|L’avvio diretto mantiene le impostazioni grafiche dell’app.
+record|Record VRAM|Registar VRAM|Enregistrer la VRAM|VRAM aufzeichnen|Registrar VRAM|Registra VRAM
+samples|NVIDIA  ·  one reading every 2 seconds|NVIDIA  ·  uma leitura a cada 2 segundos|NVIDIA  ·  une mesure toutes les 2 secondes|NVIDIA  ·  Messung alle 2 Sekunden|NVIDIA  ·  una lectura cada 2 segundos|NVIDIA  ·  una lettura ogni 2 secondi
+vodka_keys|F9 for FPS   ·   F10 for VODKA settings|F9 para FPS   ·   F10 para as definições do VODKA|F9 pour les FPS   ·   F10 pour les réglages de VODKA|F9 für FPS   ·   F10 für VODKA-Einstellungen|F9 para FPS   ·   F10 para los ajustes de VODKA|F9 per gli FPS   ·   F10 per le impostazioni di VODKA
+folder|Game folder|Pasta do jogo|Dossier du jeu|Spielordner|Carpeta del juego|Cartella del gioco
+program|Linux executable (ELF x64)|Executável Linux (ELF x64)|Exécutable Linux (ELF x64)|Linux-Programm (ELF x64)|Ejecutable de Linux (ELF x64)|Eseguibile Linux (ELF x64)
+browse|Browse|Procurar|Parcourir|Durchsuchen|Buscar|Sfoglia
+launch_settings|Launch and profiles|Arranque e perfis|Lancement et profils|Start und Profile|Inicio y perfiles|Avvio e profili
+export|Export profile|Exportar perfil|Exporter le profil|Profil exportieren|Exportar perfil|Esporta profilo
+logs|Open logs|Abrir registos|Ouvrir les journaux|Protokolle öffnen|Abrir registros|Apri registri
+tracking|Local measurements|Medições locais|Mesures locales|Lokale Messungen|Mediciones locales|Misure locali
+tracking_detail|VRAM includes other apps. Close them before comparing sessions. Exported profiles omit local paths.|A VRAM inclui outras aplicações. Fecha-as antes de comparar sessões. Os perfis exportados omitem caminhos locais.|La VRAM inclut les autres applications. Fermez-les avant de comparer deux sessions. Les profils exportés excluent les chemins locaux.|Der VRAM-Wert umfasst auch andere Programme. Schließe sie vor dem Vergleich. Exportierte Profile enthalten keine lokalen Pfade.|La VRAM incluye otras aplicaciones. Ciérralas antes de comparar sesiones. Los perfiles exportados omiten las rutas locales.|La VRAM include altre app. Chiudile prima di confrontare le sessioni. I profili esportati escludono i percorsi locali.
+ko_title|Support on Ko-fi|Apoiar no Ko-fi|Soutien sur Ko-fi|Unterstützung auf Ko-fi|Apoyar en Ko-fi|Sostegno su Ko-fi
+create|Create page|Criar página|Créer une page|Seite erstellen|Crear página|Crea pagina
+no_link|Leave blank to disable the link.|Deixa em branco para desativar o link.|Laissez vide pour désactiver le lien.|Zum Deaktivieren leer lassen.|Deja el campo vacío para desactivar el enlace.|Lascia vuoto per disattivare il link.
+bad_ko|Enter a valid Ko-fi page name or URL.|Indica um nome de página ou URL válido do Ko-fi.|Indiquez un nom de page ou une URL Ko-fi valide.|Gültigen Ko-fi-Namen oder Link eingeben.|Indica un nombre de página o una URL de Ko-fi válidos.|Inserisci un nome o URL Ko-fi valido.
+saved_link|Saved page|Página guardada|Page enregistrée|Gespeicherte Seite|Página guardada|Pagina salvata
+confirm_link|Check and save|Confirma e guarda|Vérifiez et enregistrez|Prüfen und speichern|Comprueba y guarda|Controlla e salva
+support|Support on Ko-fi|Apoiar no Ko-fi|Soutenir sur Ko-fi|Auf Ko-fi helfen|Apoyar en Ko-fi|Sostieni su Ko-fi
+ko_setup|Set up Ko-fi|Configurar Ko-fi|Configurer Ko-fi|Ko-fi einrichten|Configurar Ko-fi|Configura Ko-fi
+verify|Check|Verificar|Vérifier|Prüfen|Verificar|Verifica
+busy|Running…|A executar…|En cours…|Läuft…|En curso…|In corso…
+start|Launch|Iniciar|Lancer|Starten|Iniciar|Avvia
+windows_help|Choose vodka.exe and your game folder. Check the files before launching.|Seleciona vodka.exe e a pasta do jogo. Verifica os ficheiros antes de iniciar.|Sélectionnez vodka.exe et le dossier du jeu. Vérifiez les fichiers avant de lancer.|Wähle vodka.exe und den Spielordner. Prüfe vor dem Start die Dateien.|Elige vodka.exe y la carpeta del juego. Verifica los archivos antes de iniciar.|Scegli vodka.exe e la cartella del gioco. Verifica i file prima dell’avvio.
+linux_help|Select a trusted Linux executable. Install Gamescope separately for graphics profiles, or use direct launch.|Seleciona um executável Linux de confiança. Instala o Gamescope à parte para usar os perfis ou escolhe o arranque direto.|Choisissez un exécutable Linux fiable. Installez Gamescope séparément pour les profils ou utilisez le lancement direct.|Wähle eine vertrauenswürdige Linux-Datei. Installiere Gamescope für Grafikprofile oder nutze den Direktstart.|Elige un ejecutable de Linux de confianza. Instala Gamescope aparte para usar perfiles o elige el inicio directo.|Scegli un eseguibile Linux affidabile. Installa Gamescope separatamente per i profili o usa l’avvio diretto.
+direct_help|Select a trusted Linux executable. Check only inspects the file.|Escolhe um executável Linux de confiança. Verificar apenas inspeciona o ficheiro.|Choisissez un exécutable Linux fiable. La vérification ne lance aucun programme.|Wähle ein vertrauenswürdiges Programm. Die Prüfung startet keine Datei.|Elige un ejecutable Linux de confianza. La verificación solo inspecciona el archivo.|Scegli un eseguibile Linux affidabile. La verifica esamina solo il file.
+scope_help|Gamescope is optional. Turn it off to launch directly.|O Gamescope é opcional. Desativa-o para iniciar diretamente.|Gamescope est facultatif. Désactivez-le pour lancer directement.|Gamescope ist optional. Für den Direktstart deaktivieren.|Gamescope es opcional. Desactívalo para iniciar directamente.|Gamescope è facoltativo. Disattivalo per l’avvio diretto.
+pick_vodka|Choose vodka.exe from a trusted installation.|Escolhe vodka.exe de uma instalação de confiança.|Choisissez vodka.exe dans une installation fiable.|Wähle vodka.exe aus einer vertrauenswürdigen Installation.|Elige vodka.exe de una instalación de confianza.|Scegli vodka.exe da un’installazione affidabile.
+pick_folder|Select the game folder.|Seleciona a pasta do jogo.|Choisissez le dossier du jeu.|Wähle den Spielordner.|Elige la carpeta del juego.|Scegli la cartella del gioco.
+pick_linux|Choose a trusted Linux executable using its full path.|Indica o caminho completo de um executável Linux de confiança.|Indiquez le chemin complet d’un exécutable Linux fiable.|Gib den vollständigen Pfad eines vertrauenswürdigen Linux-Programms an.|Indica la ruta completa de un ejecutable Linux de confianza.|Indica il percorso completo di un eseguibile Linux affidabile.
+selected|Selection updated. Check the files before launching.|Seleção atualizada. Verifica os ficheiros antes de iniciar.|Sélection mise à jour. Vérifiez les fichiers avant le lancement.|Auswahl aktualisiert. Prüfe vor dem Start die Dateien.|Selección actualizada. Comprueba los archivos antes de iniciar.|Selezione aggiornata. Verifica i file prima di avviare.
+bad_path|Invalid file path.|Caminho inválido.|Chemin de fichier incorrect.|Ungültiger Dateipfad.|Ruta no válida.|Percorso non valido.
+cancel|Export cancelled.|Exportação cancelada.|Exportation annulée.|Export abgebrochen.|Exportación cancelada.|Esportazione annullata.
+exported|Profile exported without personal paths.|Perfil exportado sem caminhos pessoais.|Profil exporté sans chemins personnels.|Profil ohne persönliche Pfade exportiert.|Perfil exportado sin rutas personales.|Profilo esportato senza percorsi personali.
+no_windows|Windows folder not found.|Pasta do Windows em falta.|Dossier Windows introuvable.|Windows-Ordner fehlt.|No se encuentra la carpeta de Windows.|Cartella Windows non trovata.
+opened|Local logs folder opened.|Pasta dos registos locais aberta.|Dossier des journaux ouvert.|Protokollordner geöffnet.|Carpeta de registros abierta.|Cartella dei registri aperta.
+starting|Starting…|A iniciar…|Lancement…|Startet…|Iniciando…|Avvio…
+checking|Checking files…|A verificar os ficheiros…|Vérification des fichiers…|Dateien werden geprüft…|Verificando archivos…|Verifica dei file…
+stopped|Launch ended with an error|A execução terminou com um erro|Fin de l’exécution avec une erreur|Programm mit Fehler beendet|La ejecución terminó con un error|Esecuzione terminata con un errore
+done|Session ended|Sessão terminada|Session terminée|Sitzung beendet|Sesión finalizada|Sessione terminata
+no_samples|Session ended without VRAM readings.|Sessão terminada sem leituras de VRAM.|Session terminée sans mesure de VRAM.|Sitzung ohne VRAM-Messung beendet.|Sesión finalizada sin lecturas de VRAM.|Sessione terminata senza misure della VRAM.
+bad_graphics|Invalid graphics setting. Select a profile again.|Opção gráfica inválida. Volta a escolher um perfil.|Réglage graphique incorrect. Choisissez à nouveau un profil.|Ungültige Grafikoption. Wähle ein Profil aus.|Opción gráfica no válida. Vuelve a elegir un perfil.|Impostazione grafica non valida. Seleziona di nuovo un profilo.
+bad_screen|Use a larger output resolution for scaling.|Escolhe uma resolução de saída superior à do jogo.|Choisissez une résolution de sortie supérieure à celle du jeu.|Wähle eine höhere Ausgabeauflösung als die Spielauflösung.|Usa una resolución de salida superior a la del juego.|Scegli una risoluzione di uscita superiore a quella del gioco.
+config_dir|Settings folder unavailable.|Pasta de configuração indisponível.|Dossier des réglages indisponible.|Einstellungsordner nicht verfügbar.|Carpeta de ajustes no disponible.|Cartella delle impostazioni non disponibile.
+invalid_config|Invalid launcher.toml. Check it before saving.|O launcher.toml é inválido. Revê o ficheiro antes de guardar.|Fichier launcher.toml incorrect. Vérifiez-le avant d’enregistrer.|Ungültige launcher.toml. Vor dem Speichern prüfen.|launcher.toml no válido. Revísalo antes de guardar.|launcher.toml non valido. Controllalo prima di salvare.
+linux_ok|Linux file checks passed. Nothing was launched.|Ficheiro Linux verificado. Nenhum programa foi iniciado.|Fichier Linux vérifié. Aucun programme lancé.|Linux-Datei geprüft. Kein Programm gestartet.|Archivo Linux verificado. No se ha iniciado ningún programa.|File Linux verificato. Nessun programma avviato.
+missing|Missing file|Falta o ficheiro|Fichier manquant|Fehlende Datei|Falta el archivo|File mancante
+no_scope|Gamescope not found. Turn it off for direct launch.|Gamescope em falta. Desativa-o para iniciar diretamente.|Gamescope introuvable. Désactivez-le pour lancer directement.|Gamescope fehlt. Für den Direktstart deaktivieren.|Falta Gamescope. Desactívalo para iniciar directamente.|Gamescope non trovato. Disattivalo per l’avvio diretto.
+not_elf|Choose another executable Linux x64 file with execute permission.|Seleciona outro ficheiro Linux x64 com permissão de execução.|Choisissez un autre exécutable Linux x64 avec les droits d’exécution.|Wähle eine andere ausführbare Linux-x64-Datei mit Ausführungsrechten.|Elige otro ejecutable de Linux x64 con permiso de ejecución.|Scegli un altro file Linux x64 con permessi di esecuzione.
+vodka_ok|VODKA files found. Game and GPU compatibility remain untested.|Ficheiros do VODKA encontrados. Jogo e gráfica ainda por testar.|Fichiers VODKA présents. Le jeu et la carte restent à tester.|VODKA-Dateien gefunden. Spiel und GPU noch ungetestet.|Archivos de VODKA encontrados. El juego y la GPU siguen sin probarse.|File VODKA trovati. Gioco e GPU ancora da provare.

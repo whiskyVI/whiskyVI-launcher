@@ -1,0 +1,228 @@
+// whiskyVI · GPL-3.0-or-later · 2026-12-22
+import { ComboBox, LineEdit, CheckBox } from "std-widgets.slint";
+
+component Act inherits Rectangle {
+    in property <string> label;
+    in property <bool> main-btn;
+    in property <bool> quiet;
+    in property <bool> disabled;
+    in property <bool> warm;
+    callback click();
+    height: 40px; preferred-width: 118px; border-radius: 10px;
+    background: tap.pressed ? (root.main-btn ? #ed823e : #353641)
+        : tap.has-hover ? (root.main-btn ? #ffb16b : #30313a)
+        : root.main-btn ? #ff994f : root.quiet ? transparent : #22232b;
+    border-width: focus.has-focus || (!root.main-btn && !root.quiet) ? 1px : 0px;
+    border-color: focus.has-focus ? #ffe3c6 : #3a3b44;
+    opacity: root.disabled ? 0.45 : 1;
+    accessible-role: button; accessible-label: root.label;
+    Text {
+        text: root.label; color: root.main-btn ? #211309 : root.warm ? #ffa86a : #f0f0f5;
+        horizontal-alignment: center; vertical-alignment: center; font-size: 14px; font-weight: 650;
+    }
+    focus := FocusScope {
+        enabled: !root.disabled;
+        key-pressed(e) => {
+            if (e.text == Key.Return || e.text == " ") {root.click(); return accept;}
+            return reject;
+        }
+    }
+    tap := TouchArea {
+        enabled: !root.disabled; mouse-cursor: pointer; clicked => {root.click();}
+    }
+}
+
+component Field inherits VerticalLayout {
+    in property <string> label;
+    in property <[string]> options;
+    in-out property <int> selection;
+    in property <bool> disabled;
+    spacing: 6px;
+    Text { text: root.label; font-size: 13px; font-weight: 550; color: #c7c8d1; height: 18px; }
+    ComboBox { current-index <=> root.selection; model: root.options; enabled: !root.disabled; height: 38px; }
+}
+
+component Mode inherits Rectangle {
+    in property <string> label;
+    in property <string> note;
+    in property <bool> active;
+    callback chosen();
+    height: 63px; border-radius: 10px; border-width: 1px;
+    border-color: root.active || keys.has-focus ? #ed914d : hit.has-hover ? #686872 : #353640;
+    background: root.active ? #32241e : hit.has-hover ? #242630 : #1c1d24;
+    accessible-role: button; accessible-label: root.label + " " + root.note;
+    Text { x: 15px; y: 10px; height: 21px; text: root.label; color: root.active ? #ffab6e : #f2f1f6; font-size: 15px; font-weight: 700; }
+    Text { x: 15px; y: 33px; height: 18px; text: root.note; font-size: 12px; color: #b7b5bf; }
+    Rectangle { x: parent.width - 30px; y: 15px; width: 14px; height: 14px; border-radius: 7px;
+        border-width: 1px; border-color: root.active ? #ff9d5a : #70717c;
+        if root.active: Rectangle { x: 3px; y: 3px; width: 8px; height: 8px; border-radius: 4px; background: #ff9d5a; }
+    }
+    keys := FocusScope { key-pressed(e) => { if e.text == Key.Return || e.text == " " {root.chosen();return accept;} return reject; } }
+    hit := TouchArea { mouse-cursor: pointer; clicked => {root.chosen();} }
+}
+
+component Fine inherits Text { color: #a6a7b5; font-size: 13px; vertical-alignment: center; wrap: word-wrap; }
+component Section inherits Text { color: #f2f1f5; font-size: 16px; font-weight: 700; vertical-alignment: center; }
+component Kicker inherits Text { font-size: 11px; font-weight: 700; letter-spacing: 1px; color: #a2a5b6; vertical-alignment: center; }
+
+export component Launcher inherits Window {
+    in-out property <bool> options;
+    in-out property <bool> busy;
+    in-out property <bool> win;
+    pure callback translate(string) -> string;
+    in-out property <string> program;
+    in-out property <string> vodka;
+    in-out property <bool> gamescope;
+    in-out property <int> filter;
+    in-out property <int> screen;
+    changed gamescope => {root.action(9);}
+    in-out property <bool> measure;
+    in-out property <string> game;
+    in-out property <string> ko;
+    in-out property <string> saved-ko;
+    in-out property <string> ko-preview;
+    property <bool> ko-ready: root.ko-preview != "" && root.saved-ko == root.ko;
+    changed ko => { root.action(10); }
+    changed scaler => { root.action(9); }
+    in-out property <string> gpu: root.translate("detecting");
+    in-out property <string> vram: root.translate("waiting");
+    in-out property <float> usage;
+    in-out property <string> note;
+    in-out property <int> tone;
+    in-out property <int> resolution;
+    in-out property <int> scaler;
+    in-out property <int> quality;
+    in-out property <int> fps;
+    callback action(int);
+    callback profile(int);
+    property <int> preset: (root.win ? root.scaler != 0 : !root.gamescope || root.filter != 0 || root.screen != 0) ? -1
+        : root.resolution == 0 && root.fps == 0 ? 0
+        : root.resolution == 0 && root.fps == 2 ? 1
+        : root.resolution == 1 && root.fps == 2 ? 2 : -1;
+
+    title: "whiskyVI  /  " + (root.win ? "Windows" : "Linux");
+    preferred-width: 902px; preferred-height: 686px; min-width: 840px; min-height: 643px;
+    background: #121318;
+    default-font-size: 14px;
+    VerticalLayout {
+        padding-left: 28px; padding-right: 28px; padding-top: 17px; padding-bottom: 18px; spacing: 13px;
+        HorizontalLayout {
+            height: 42px; spacing: 9px;
+            Rectangle { width: 43px;
+                Path { x: 0px; y: 6px; width: 38px; height: 30px; viewbox-width: 38; viewbox-height: 30;
+                    commands: "M 0 3 L 7 3 L 12 19 L 16 8 L 20 18 L 15 29 L 9 29 Z M 16 3 L 23 3 L 26 15 L 31 3 L 38 3 L 28 29 L 24 29 Z"; fill: #ff994f; }
+            }
+            HorizontalLayout { spacing: 0px; alignment: start;
+                Text { text: "whisky"; color: #fffafa; font-size: 27px; font-weight: 800; vertical-alignment: center; }
+                Text { text: "VI"; color: #ff994f; font-size: 27px; font-weight: 800; vertical-alignment: center; }
+            }
+            Rectangle { width: 9px; }
+            Kicker { text: root.win ? "WINDOWS   /   VODKA" : "LINUX   /   X64"; }
+            Rectangle { horizontal-stretch: 1; }
+            Act { label: root.options ? root.translate("back") : root.translate("settings"); width: 148px; quiet: true; click => {root.options = !root.options;} }
+            Act { label: root.translate("save"); width: 120px; click => {root.action(1);} }
+        }
+        Rectangle {
+            min-height: 91px; max-height: 116px; vertical-stretch: 1;
+            border-radius: 14px; background: @linear-gradient(100deg, #20222b 0%, #21212b 50%, #38261f 100%);
+            clip: true;
+            for n in 13 : Path {
+                x: parent.width - 458px + n * 10px; y: -12px; width: 120px; height: parent.height + 24px;
+                viewbox-width: 120; viewbox-height: 120; commands: "M 0 121 L 55 54 L 77 54 L 121 -1";
+                stroke: #ef955b; stroke-width: 1.2px; opacity: 0.08 + 0.022 * n;
+            }
+            VerticalLayout { x: 21px; width: parent.width - 376px; alignment: center; spacing: 5px;
+                Kicker { text: root.translate("gpu"); }
+                Text { text: root.gpu; color: #faf7f6; font-size: 21px; font-weight: 700; overflow: elide; }
+                Fine { text: root.win ? "Windows  ·  D3D12" : root.gamescope ? "Linux  ·  Gamescope" : root.translate("native"); font-size: 12px; }
+            }
+            VerticalLayout { x: parent.width - 264px; width: 242px; alignment: center; spacing: 9px;
+                Kicker { text: root.translate("vram"); color: #d5bba9; }
+                Text { text: root.vram; color: #fff3e9; font-size: 14px; font-weight: 600; overflow: elide; }
+                Rectangle { height: 5px; border-radius: 3px; background: #57443b;
+                    Rectangle { width: parent.width * root.usage; background: #ffa55c; border-radius: 3px; }
+                }
+            }
+        }
+
+        if !root.options: VerticalLayout {
+            spacing: 12px; vertical-stretch: 1;
+            HorizontalLayout { height: 23px;
+                Section { text: root.translate("graphics"); }
+                Rectangle { horizontal-stretch: 1; }
+                Fine { text: root.win ? "VODKA  ·  Series S" : root.translate("scope_profiles"); font-size: 12px; }
+            }
+            HorizontalLayout { spacing: 10px; height: 63px;
+                Mode { label: root.translate("economy"); note: "720p  ·  30 FPS"; active: root.preset == 0; chosen => { root.profile(0); } }
+                Mode { label: root.translate("laptop"); note: "720p  ·  60 FPS"; active: root.preset == 1; chosen => { root.profile(1); } }
+                Mode { label: root.translate("balanced"); note: "936p  ·  60 FPS"; active: root.preset == 2; chosen => { root.profile(2); } }
+            }
+            if root.win: HorizontalLayout { spacing: 12px; height: 62px;
+                Field { label: root.translate("resolution"); options: ["1280 × 720", "1664 × 936", "1920 × 1080", "2560 × 1440", root.translate("default")]; selection <=> root.resolution; }
+                Field { label: "Upscaling"; options: [root.translate("default"), "NVIDIA DLSS", "AMD FSR", "Intel XeSS"]; selection <=> root.scaler; }
+                Field { label: root.translate("quality"); options: [root.translate("quality"), root.translate("balanced"), root.translate("performance"), "1:1"]; selection <=> root.quality; disabled: root.scaler == 0; }
+            }
+            if !root.win: HorizontalLayout { spacing: 12px; height: 62px;
+                Field { label: root.translate("resolution"); options: ["1280 × 720", "1664 × 936", "1920 × 1080", "2560 × 1440"]; selection <=> root.resolution; disabled: !root.gamescope; }
+                Field { label: root.translate("filter"); options: [root.translate("linear"), "AMD FSR 1", "NVIDIA NIS"]; selection <=> root.filter; disabled: !root.gamescope; }
+                Field { label: root.translate("output"); options: ["1920 × 1080", "2560 × 1440", "3840 × 2160"]; selection <=> root.screen; disabled: !root.gamescope; }
+            }
+            HorizontalLayout { spacing: 12px; height: 62px;
+                Field { label: root.translate("framerate"); options: ["30 FPS","40 FPS","60 FPS",root.translate("default")]; selection <=> root.fps; width: 210px; disabled: !root.win && !root.gamescope; }
+                if root.win: VerticalLayout { spacing: 6px; horizontal-stretch: 1;
+                    Text { text: "VODKA  /  Windows"; color: #c7c8d1; font-size: 13px; font-weight: 550; height: 18px; }
+                    HorizontalLayout { spacing: 10px; height: 38px;
+                        LineEdit { placeholder-text: root.translate("vodka_path"); text <=> root.vodka; horizontal-stretch: 1; }
+                        Act { label: root.translate("choose"); width: 142px; height: 38px; disabled: root.busy; click => {root.action(11);} }
+                    }
+                }
+                if !root.win: VerticalLayout { spacing: 2px; horizontal-stretch: 1;
+                    CheckBox { text: root.translate("scope_toggle"); checked <=> root.gamescope; }
+                    Fine { text: root.gamescope ? root.translate("scope_active") : root.translate("scope_off"); font-size: 12px; height: 26px; }
+                }
+            }
+            HorizontalLayout { height: 32px; spacing: 18px; alignment: start;
+                CheckBox { text: root.translate("record"); checked <=> root.measure; }
+                Fine { text: root.win ? root.translate("vodka_keys") : root.translate("samples"); }
+            }
+            HorizontalLayout { height: 38px; spacing: 10px;
+                if root.win: LineEdit { placeholder-text: root.translate("folder"); text <=> root.game; horizontal-stretch: 1; }
+                if !root.win: LineEdit { placeholder-text: root.translate("program"); text <=> root.program; horizontal-stretch: 1; }
+                Act { label: root.translate("browse"); width: 142px; height: 38px; disabled: root.busy; click => { root.action(0); } }
+            }
+        }
+        if root.options: VerticalLayout {
+            spacing: 8px; vertical-stretch: 1;
+            Section { text: root.translate("launch_settings"); height: 26px; }
+            HorizontalLayout { height: 40px; spacing: 10px; alignment: start;
+                Act { label: root.win ? "vodka.exe" : root.translate("choose"); width: 160px; disabled: root.busy; click => {root.action(root.win ? 11 : 0);} }
+                Act { label: root.translate("export"); width: 180px; click => {root.action(5);} }
+                Act { label: root.translate("logs"); width: 180px; click => {root.action(6);} }
+            }
+            Fine { height: 50px; text: root.win ? root.translate("windows_help") : root.translate("linux_help"); }
+            Section { height: 29px; text: root.translate("tracking"); }
+            Fine { text: root.translate("tracking_detail"); height: 34px; }
+            Rectangle { height: 1px; background: #32333c; }
+            Section { text: root.translate("ko_title"); height: 24px; }
+            HorizontalLayout { height: 40px; spacing: 10px;
+                LineEdit { text <=> root.ko; placeholder-text: "https://ko-fi.com/…"; horizontal-stretch: 1; }
+                Act { label: root.translate("create"); width: 156px; click => {root.action(8);} }
+            }
+            Fine { text: root.ko == "" ? root.translate("no_link") : root.ko-preview == "" ? root.translate("bad_ko") : root.ko-ready ? root.translate("saved_link") + "   ·   " + root.ko-preview : root.translate("confirm_link") + "   ·   " + root.ko-preview; height: 23px; overflow: elide; }
+        }
+        Rectangle { height: 1px; background: #30313c; }
+        HorizontalLayout { height: 52px; spacing: 14px;
+            Fine { text: root.note; color: root.tone == 1 ? #ffb180 : root.tone == 2 ? #8bdfbb : #b8b9c4; overflow: elide; horizontal-stretch: 1; }
+            VerticalLayout { alignment: center;
+                Act { label: root.ko-ready ? root.translate("support") : root.translate("ko_setup"); warm: true; quiet: true; width: 162px;
+                    click => { if root.ko-ready {root.action(7);} else {root.options = true;} } }
+            }
+        }
+        HorizontalLayout { height: 44px; spacing: 10px;
+            Kicker { text: "0.3.2  /  RC.2"; }
+            Rectangle { horizontal-stretch: 1; }
+            Act { label: root.translate("verify"); width: 132px; height: 44px; disabled: root.busy; click => {root.action(2);} }
+            Act { label: root.busy ? root.translate("busy") : root.translate("start"); width: 185px; height: 44px; main-btn: true; disabled: root.busy; click => {root.action(3);} }
+        }
+    }
+}

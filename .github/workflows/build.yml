@@ -1,0 +1,56 @@
+name: Build whiskyVI
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    name: ${{ matrix.platform }} x64
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            platform: Linux
+          - os: windows-2025
+            platform: Windows
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 75
+    env:
+      CARGO_BUILD_JOBS: "2"
+      CARGO_PROFILE_RELEASE_OPT_LEVEL: "1"
+      CARGO_PROFILE_RELEASE_DEBUG: "0"
+      CARGO_PROFILE_RELEASE_LTO: "off"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "32"
+      CARGO_PROFILE_RELEASE_STRIP: "debuginfo"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Linux build dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pkg-config libfontconfig1-dev libxkbcommon-dev libwayland-dev libx11-dev libxcb1-dev fonts-dejavu-core
+      - name: Stable Rust
+        run: rustup toolchain install stable --profile minimal
+      - name: Check the source and comparison tool
+        run: python -m unittest discover -v -s tests
+      - name: Rust tests
+        run: cargo +stable test --release --locked
+      - name: Native launcher
+        run: cargo +stable build --release --locked
+      - name: Check UI and package local test files
+        run: python tools/package.py ${{ matrix.platform }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: whiskyVI-${{ matrix.platform }}-x64
+          path: dist/*
+          if-no-files-found: error
+          retention-days: 7

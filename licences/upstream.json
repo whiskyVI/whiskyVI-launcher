@@ -1,0 +1,210 @@
+[
+  {
+    "crate": "clipboard-win-5.5.0",
+    "license": "BSL-1.0",
+    "revision": "a71229f8eab05000491982a0e6b4b3e66b3e0c6c",
+    "texts": [
+      {
+        "file": "clipboard-win.txt",
+        "url": "https://github.com/DoumanAsh/clipboard-win/blob/a71229f8eab05000491982a0e6b4b3e66b3e0c6c/LICENSE",
+        "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+      }
+    ],
+    "checksum": "9b76efc7832e7f5d7c01ab24ca5cd8041a47dd58e2f6054bfb53a815a2b4bf6f"
+  },
+  {
+    "crate": "drm-fourcc-2.2.0",
+    "license": "MIT",
+    "revision": "7b9f80060ffd4b35cd236437e65a17fb517d163c",
+    "texts": [
+      {
+        "file": "drm-fourcc.txt",
+        "url": "https://github.com/dzfranklin/drm-fourcc-rs/blob/bb1b81f184650e1418e1dce512e34071675206d7/LICENSE",
+        "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      }
+    ],
+    "checksum": "0aafbcdb8afc29c1a7ee5fbe53b5d62f4565b35a042a662ca9fecd0b54dae6f4"
+  },
+  {
+    "crate": "gl_generator-0.14.0",
+    "license": "Apache-2.0",
+    "revision": "ea503e8d5fb6d73c6030e6191ce738cd3bf3433e",
+    "texts": [
+      {
+        "file": "Apache-2.0.txt",
+        "url": "https://github.com/rust-windowing/gl-rs/blob/ea503e8d5fb6d73c6030e6191ce738cd3bf3433e/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "checksum": "1a95dfc23a2b4a9a2f5ab41d194f8bfda3cabec42af4e39f08c339eb2a0c124d"
+  },
+  {
+    "crate": "khronos_api-3.1.0",
+    "license": "Apache-2.0",
+    "revision": "f150967b1c44ae888e6676f93f639ebc82771bdc",
+    "texts": [
+      {
+        "file": "Apache-2.0.txt",
+        "url": "https://github.com/rust-windowing/gl-rs/blob/f150967b1c44ae888e6676f93f639ebc82771bdc/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "checksum": "e2db585e1d738fc771bf08a151420d3ed193d9d895a36df7f6f8a9456b911ddc"
+  },
+  {
+    "crate": "lyon_algorithms-1.0.22",
+    "license": "MIT OR Apache-2.0",
+    "revision": "db98d26a1a90076a7a894262dcb51117eef643c8",
+    "texts": [
+      {
+        "file": "lyon-APACHE.txt",
+        "url": "https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "file": "lyon-MIT.txt",
+        "url": "https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      }
+    ],
+    "checksum": "f3a6b9d4e8b48acd531fbf1241ad9b270df6e60b6b92bdea1469f4f40899d805"
+  },
+  {
+    "crate": "lyon_extra-1.1.0",
+    "license": "MIT OR Apache-2.0",
+    "revision": "56219c95c658d4f39de7b190d98e57d5773ba241",
+    "texts": [
+      {
+        "file": "lyon-APACHE.txt",
+        "url": "https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "file": "lyon-MIT.txt",
+        "url": "https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      }
+    ],
+    "checksum": "7755f08423275157ad1680aaecc9ccb7e0cc633da3240fea2d1522935cc15c72"
+  },
+  {
+    "crate": "lyon_geom-1.0.20",
+    "license": "MIT OR Apache-2.0",
+    "revision": "db98d26a1a90076a7a894262dcb51117eef643c8",
+    "texts": [
+      {
+        "file": "lyon-APACHE.txt",
+        "url": "https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "file": "lyon-MIT.txt",
+        "url": "https://github.com/nical/lyon/blob/db98d26a1a90076a7a894262dcb51117eef643c8/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      }
+    ],
+    "checksum": "d82dd26aa4dc0b5b70b9115de59824842bcb43cf4a28e1b1e6d0ad148c93f93e"
+  },
+  {
+    "crate": "lyon_path-1.0.19",
+    "license": "MIT OR Apache-2.0",
+    "revision": "56219c95c658d4f39de7b190d98e57d5773ba241",
+    "texts": [
+      {
+        "file": "lyon-APACHE.txt",
+        "url": "https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-APACHE",
+        "sha256": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06"
+      },
+      {
+        "file": "lyon-MIT.txt",
+        "url": "https://github.com/nical/lyon/blob/56219c95c658d4f39de7b190d98e57d5773ba241/LICENSE-MIT",
+        "sha256": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      }
+    ],
+    "checksum": "5c463f9c428b7fc5ec885dcd39ce4aa61e29111d0e33483f6f98c74e89d8621e"
+  },
+  {
+    "crate": "profiling-1.0.18",
+    "license": "MIT OR Apache-2.0",
+    "revision": "8271551172eb6fa4cba47369aedd93790c623df9",
+    "texts": [
+      {
+        "file": "profiling-APACHE.txt",
+        "url": "https://github.com/aclysma/profiling/blob/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-APACHE",
+        "sha256": "10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551"
+      },
+      {
+        "file": "profiling-MIT.txt",
+        "url": "https://github.com/aclysma/profiling/blob/8271551172eb6fa4cba47369aedd93790c623df9/LICENSE-MIT",
+        "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333"
+      }
+    ],
+    "checksum": "3d595e54a326bc53c1c197b32d295e14b169e3cfeaa8dc82b529f947fba6bcf5"
+  },
+  {
+    "crate": "rspolib-0.1.2",
+    "license": "MIT",
+    "revision": "8170d99ebad29d894712ccb3dc6d0be2198d3055",
+    "texts": [
+      {
+        "file": "rspolib.txt",
+        "url": "https://github.com/mondeja/rspolib/blob/8170d99ebad29d894712ccb3dc6d0be2198d3055/LICENSE",
+        "sha256": "4fe9b5fce8fd028261959d039d19ef66182be088ab48ffa97dbeaef7b35e39c3"
+      }
+    ],
+    "checksum": "4fda9a7796aff63a7b1b39ccc93fffaaf65e20042984b4843041a49ca4677535"
+  },
+  {
+    "crate": "skia-bindings-0.157.0",
+    "license": "MIT",
+    "revision": "30669978c3f39a73e8a7ac74eead8d414eb1891d",
+    "dirty": true,
+    "texts": [
+      {
+        "file": "rust-skia.txt",
+        "url": "https://github.com/rust-skia/rust-skia/blob/30669978c3f39a73e8a7ac74eead8d414eb1891d/LICENSE",
+        "sha256": "4b33ed5b329a3a79eb1243fd91373c68b0ae0b9df7503bfc50d0c5253adf1b9a"
+      }
+    ],
+    "checksum": "3930c7f5e8d813364d74c3b17b227f3bb3a84504f93bb1f8c222d8fd5a7d9c6f"
+  },
+  {
+    "crate": "skia-safe-0.157.0",
+    "license": "MIT",
+    "revision": "30669978c3f39a73e8a7ac74eead8d414eb1891d",
+    "texts": [
+      {
+        "file": "rust-skia.txt",
+        "url": "https://github.com/rust-skia/rust-skia/blob/30669978c3f39a73e8a7ac74eead8d414eb1891d/LICENSE",
+        "sha256": "4b33ed5b329a3a79eb1243fd91373c68b0ae0b9df7503bfc50d0c5253adf1b9a"
+      }
+    ],
+    "checksum": "dc1c946dbc1a10b6b1ace7e368ea71f96c81448bbf55effcad0a9a3a392358eb"
+  },
+  {
+    "crate": "spirv-0.4.0+sdk-1.4.341.0",
+    "license": "Apache-2.0",
+    "revision": "8afc3d0ac8e158128cd1410bb2e4b4c26ab11bb4",
+    "texts": [
+      {
+        "file": "Apache-2.0.txt",
+        "url": "https://github.com/gfx-rs/rspirv/blob/8afc3d0ac8e158128cd1410bb2e4b4c26ab11bb4/LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      }
+    ],
+    "checksum": "d9571ea910ebd84c86af4b3ed27f9dbdc6ad06f17c5f96146b2b671e2976744f"
+  },
+  {
+    "crate": "taffy-0.15.1",
+    "license": "MIT",
+    "revision": "0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a",
+    "texts": [
+      {
+        "file": "taffy.txt",
+        "url": "https://github.com/DioxusLabs/taffy/blob/0064bd54cbe38bf1d8bcd6ec6ab0704d45fb048a/LICENSE",
+        "sha256": "f97daf1a0124413dccf399a4e6626b4b74acd05282f80b6d64ac82225650b77a"
+      }
+    ],
+    "checksum": "31f7bd2d97198df05186f93a3a3c306845f40e8b3c22bf9279cdd7e5cf5fea7d"
+  }
+]
